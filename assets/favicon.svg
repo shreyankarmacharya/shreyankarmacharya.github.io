@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="12" fill="#3a4031"/>
-  <!-- "SK" drawn as strokes, so it looks the same without any font installed. -->
-  <g fill="none" stroke="#faf9f6" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M27 22c-2-3-5-4-8-4-5 0-8 3-8 7 0 9 17 5 17 14 0 4-4 7-9 7-4 0-7-1-9-4"/>
-    <path d="M37 18v28M53 18 37 35M44 28l10 18"/>
-  </g>
-</svg>
